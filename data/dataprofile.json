@@ -1,0 +1,35 @@
+{
+    "name": "Muhammad Rifai",
+    "title": "Electronic Engineering",
+    "description": "An Electronic Engineering student focusing on IoT and control systems. Experienced in integrating various sensors and microcontrollers through precision software development. Possesses a deep understanding of the engineering project development cycle, from simulation to physical implementation in the field.",
+    "profileImage": "images/profile.jpg",
+    "email": "m.rifai.gbs@gmail.com",
+    "phone": "+62 82327063194",
+    "location": "Kendal, Indonesia",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "#" 
+        },
+        {
+            "platform": "GitHub",
+            "url": "#"
+        },
+        {
+            "platform": "Instagram",
+            "url": "#"
+        }
+    ],
+    "cv": {
+        "text": "Download CV",
+        "file": "docs/CV_Rifai.pdf",
+        "icon": "fas fa-file-pdf"
+    },
+    "skills": [
+        {"name": "Troubleshooting & Repair", "icon": "fas fa-tools", "level": 85},
+        {"name": "Schematic Diagrams", "icon": "fas fa-project-diagram", "level": 80},
+        {"name": "Measuring Instruments", "icon": "fas fa-tachometer-alt", "level": 90},
+        {"name": "IoT & Control Systems", "icon": "fas fa-network-wired", "level": 80},
+        {"name": "Teamwork & Communication", "icon": "fas fa-users", "level": 90}
+    ]
+}

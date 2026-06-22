@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Politeknik Negeri Semarang",
+        "logo": "images/polines-logo.png",
+        "major": "Diploma 3 - Electronic Engineering",
+        "year": "2023 - 2026",
+        "description": "Fokus pada Internet of Things (IoT) dan sistem kontrol. Mempelajari integrasi berbagai sensor dan mikrokontroler melalui pengembangan perangkat lunak yang presisi, serta memahami siklus pengembangan proyek teknik dari simulasi hingga implementasi fisik."
+    },
+    {
+        "university": "SMKN 2 Kendal",
+        "logo": "images/smkn2-logo.png",
+        "major": "Refrigeration and Air Conditioning Engineering",
+        "year": "2020 - 2023",
+        "description": "Mempelajari dasar-dasar teknik pendingin dan tata udara, serta praktik kelistrikan dasar yang menjadi pondasi kuat untuk melanjutkan ke bidang teknik elektronika."
+    }
+]

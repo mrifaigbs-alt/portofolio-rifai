@@ -1,0 +1,16 @@
+[
+    {
+        "company": "CV Hartono Audio Authorized",
+        "logo": "images/hartono-logo.png",
+        "position": "Internship - Repair & Maintenance Dept",
+        "year": "2025",
+        "description": "Melakukan troubleshooting dan perbaikan komponen pada amplifier Yamaha serta instrumen musik elektronik. Bertanggung jawab dalam menganalisis kerusakan sirkuit dan melakukan penggantian suku cadang secara presisi."
+    },
+    {
+        "company": "PT. Panasonic Gobel",
+        "logo": "images/panasonic-logo.png",
+        "position": "Internship - Production Operator (Lane Urethane)",
+        "year": "2022",
+        "description": "Mengoperasikan mesin manufaktur pada lini produksi insulasi bodi kulkas. Disiplin dalam menerapkan standar Keselamatan dan Kesehatan Kerja (K3) serta budaya kerja industri (5S) di area produksi."
+    }
+]
